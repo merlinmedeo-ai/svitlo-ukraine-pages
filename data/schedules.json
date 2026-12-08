@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T22:11:46.822Z",
+  "generatedAt": "2026-12-08T07:46:01.646Z",
   "source": {
     "name": "АТ «Черкасиобленерго» — новини ГПВ",
     "indexUrl": "https://www.cherkasyoblenergo.com/media",
@@ -10,8 +10,8 @@
     {
       "date": "2026-12-08",
       "status": "available",
-      "publishedAt": "2026-12-07T19:26:00.000Z",
-      "articleUrl": "https://www.cherkasyoblenergo.com/media/hrafik-pohodynnykh-vidklyuchen-hpv-na-8-hrudnya?lang=uk",
+      "publishedAt": "2026-12-08T05:44:00.000Z",
+      "articleUrl": "https://www.cherkasyoblenergo.com/media/onovleno-hrafik-pohodynnykh-vidklyuchen-hpv-na-8-hrudnya-1?lang=uk",
       "checkedAt": null,
       "queues": [
         {
@@ -43,11 +43,6 @@
           "id": "1.2",
           "intervals": [
             {
-              "from": "00:00",
-              "to": "02:00",
-              "state": "outage"
-            },
-            {
               "from": "06:00",
               "to": "08:00",
               "state": "outage"
@@ -72,11 +67,6 @@
         {
           "id": "2.1",
           "intervals": [
-            {
-              "from": "04:00",
-              "to": "06:00",
-              "state": "outage"
-            },
             {
               "from": "11:00",
               "to": "14:00",
@@ -123,11 +113,6 @@
           "id": "3.1",
           "intervals": [
             {
-              "from": "00:00",
-              "to": "02:00",
-              "state": "outage"
-            },
-            {
               "from": "06:00",
               "to": "09:00",
               "state": "outage"
@@ -148,12 +133,7 @@
           "id": "3.2",
           "intervals": [
             {
-              "from": "02:00",
-              "to": "04:00",
-              "state": "outage"
-            },
-            {
-              "from": "08:00",
+              "from": "07:30",
               "to": "11:00",
               "state": "outage"
             },
@@ -173,13 +153,8 @@
           "id": "4.1",
           "intervals": [
             {
-              "from": "00:00",
-              "to": "02:00",
-              "state": "outage"
-            },
-            {
-              "from": "06:00",
-              "to": "08:00",
+              "from": "06:30",
+              "to": "09:00",
               "state": "outage"
             },
             {
@@ -197,11 +172,6 @@
         {
           "id": "4.2",
           "intervals": [
-            {
-              "from": "02:00",
-              "to": "04:00",
-              "state": "outage"
-            },
             {
               "from": "08:00",
               "to": "11:00",
@@ -223,11 +193,6 @@
           "id": "5.1",
           "intervals": [
             {
-              "from": "04:00",
-              "to": "06:00",
-              "state": "outage"
-            },
-            {
               "from": "08:00",
               "to": "11:00",
               "state": "outage"
@@ -248,11 +213,6 @@
           "id": "5.2",
           "intervals": [
             {
-              "from": "04:00",
-              "to": "06:00",
-              "state": "outage"
-            },
-            {
               "from": "09:00",
               "to": "12:00",
               "state": "outage"
@@ -272,11 +232,6 @@
         {
           "id": "6.1",
           "intervals": [
-            {
-              "from": "02:00",
-              "to": "04:00",
-              "state": "outage"
-            },
             {
               "from": "08:00",
               "to": "11:00",
