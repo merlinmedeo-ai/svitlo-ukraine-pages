@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T11:23:01.551Z",
+  "checkedAt": "2026-12-29T18:57:40.910Z",
   "sourceHealthy": true,
   "dates": [
     {
       "date": "2026-12-29",
       "healthy": true,
-      "checkedAt": "2026-12-29T11:23:01.551Z",
+      "checkedAt": "2026-12-29T18:57:40.910Z",
       "note": null
     },
     {
       "date": "2026-12-30",
       "healthy": true,
-      "checkedAt": "2026-12-29T11:23:01.551Z",
+      "checkedAt": "2026-12-29T18:57:40.910Z",
       "note": null
     }
   ]
