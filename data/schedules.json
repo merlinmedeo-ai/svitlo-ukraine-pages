@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T22:21:30.448Z",
+  "generatedAt": "2027-01-01T10:28:20.268Z",
   "source": {
     "name": "АТ «Черкасиобленерго» — новини ГПВ",
     "indexUrl": "https://www.cherkasyoblenergo.com/media",
@@ -10,26 +10,16 @@
     {
       "date": "2027-01-01",
       "status": "available",
-      "publishedAt": "2026-12-31T17:55:00.000Z",
-      "articleUrl": "https://www.cherkasyoblenergo.com/media/hrafik-pohodynnykh-vidklyuchen-hpv-na-1-sichnya?lang=uk",
+      "publishedAt": "2027-01-01T08:50:00.000Z",
+      "articleUrl": "https://www.cherkasyoblenergo.com/media/onovleno-hrafik-pohodynnykh-vidklyuchen-hpv-na-1-sichnya-1?lang=uk",
       "checkedAt": null,
       "queues": [
         {
           "id": "1.1",
           "intervals": [
             {
-              "from": "00:00",
-              "to": "02:00",
-              "state": "outage"
-            },
-            {
-              "from": "06:00",
-              "to": "08:00",
-              "state": "outage"
-            },
-            {
-              "from": "14:00",
-              "to": "16:00",
+              "from": "13:30",
+              "to": "15:30",
               "state": "outage"
             },
             {
@@ -43,16 +33,6 @@
           "id": "1.2",
           "intervals": [
             {
-              "from": "08:00",
-              "to": "10:00",
-              "state": "outage"
-            },
-            {
-              "from": "14:00",
-              "to": "16:00",
-              "state": "outage"
-            },
-            {
               "from": "19:00",
               "to": "21:00",
               "state": "outage"
@@ -63,18 +43,8 @@
           "id": "2.1",
           "intervals": [
             {
-              "from": "00:00",
-              "to": "02:00",
-              "state": "outage"
-            },
-            {
-              "from": "08:00",
-              "to": "10:00",
-              "state": "outage"
-            },
-            {
-              "from": "14:00",
-              "to": "16:00",
+              "from": "13:30",
+              "to": "15:30",
               "state": "outage"
             },
             {
@@ -88,13 +58,18 @@
           "id": "2.2",
           "intervals": [
             {
-              "from": "02:00",
-              "to": "04:00",
+              "from": "13:00",
+              "to": "15:00",
               "state": "outage"
-            },
+            }
+          ]
+        },
+        {
+          "id": "3.1",
+          "intervals": [
             {
-              "from": "08:00",
-              "to": "10:00",
+              "from": "09:30",
+              "to": "11:30",
               "state": "outage"
             },
             {
@@ -105,41 +80,11 @@
           ]
         },
         {
-          "id": "3.1",
-          "intervals": [
-            {
-              "from": "02:00",
-              "to": "04:00",
-              "state": "outage"
-            },
-            {
-              "from": "10:00",
-              "to": "12:00",
-              "state": "outage"
-            },
-            {
-              "from": "16:00",
-              "to": "18:00",
-              "state": "outage"
-            }
-          ]
-        },
-        {
           "id": "3.2",
           "intervals": [
             {
-              "from": "04:00",
-              "to": "06:00",
-              "state": "outage"
-            },
-            {
-              "from": "10:00",
-              "to": "12:00",
-              "state": "outage"
-            },
-            {
-              "from": "16:00",
-              "to": "18:00",
+              "from": "15:30",
+              "to": "17:30",
               "state": "outage"
             }
           ]
@@ -148,13 +93,8 @@
           "id": "4.1",
           "intervals": [
             {
-              "from": "02:00",
-              "to": "04:00",
-              "state": "outage"
-            },
-            {
-              "from": "10:00",
-              "to": "12:00",
+              "from": "09:30",
+              "to": "11:30",
               "state": "outage"
             },
             {
@@ -168,13 +108,8 @@
           "id": "4.2",
           "intervals": [
             {
-              "from": "04:00",
-              "to": "06:00",
-              "state": "outage"
-            },
-            {
-              "from": "16:00",
-              "to": "18:00",
+              "from": "15:30",
+              "to": "17:30",
               "state": "outage"
             },
             {
@@ -188,18 +123,8 @@
           "id": "5.1",
           "intervals": [
             {
-              "from": "04:00",
-              "to": "06:00",
-              "state": "outage"
-            },
-            {
-              "from": "12:00",
-              "to": "14:00",
-              "state": "outage"
-            },
-            {
-              "from": "17:00",
-              "to": "19:00",
+              "from": "11:30",
+              "to": "13:30",
               "state": "outage"
             },
             {
@@ -213,16 +138,6 @@
           "id": "5.2",
           "intervals": [
             {
-              "from": "00:00",
-              "to": "02:00",
-              "state": "outage"
-            },
-            {
-              "from": "12:00",
-              "to": "14:00",
-              "state": "outage"
-            },
-            {
               "from": "18:00",
               "to": "20:00",
               "state": "outage"
@@ -233,8 +148,8 @@
           "id": "6.1",
           "intervals": [
             {
-              "from": "06:00",
-              "to": "08:00",
+              "from": "11:00",
+              "to": "13:00",
               "state": "outage"
             },
             {
@@ -253,13 +168,8 @@
           "id": "6.2",
           "intervals": [
             {
-              "from": "06:00",
-              "to": "08:00",
-              "state": "outage"
-            },
-            {
-              "from": "12:00",
-              "to": "14:00",
+              "from": "11:30",
+              "to": "13:30",
               "state": "outage"
             },
             {
