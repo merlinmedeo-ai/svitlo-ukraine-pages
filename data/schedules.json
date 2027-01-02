@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T23:54:30.536Z",
+  "generatedAt": "2027-01-02T10:56:03.546Z",
   "source": {
     "name": "АТ «Черкасиобленерго» — новини ГПВ",
     "indexUrl": "https://www.cherkasyoblenergo.com/media",
@@ -10,8 +10,8 @@
     {
       "date": "2027-01-02",
       "status": "available",
-      "publishedAt": "2027-01-01T17:26:00.000Z",
-      "articleUrl": "https://www.cherkasyoblenergo.com/media/hrafik-pohodynnykh-vidklyuchen-hpv-na-2-sichnya?lang=uk",
+      "publishedAt": "2027-01-02T09:25:00.000Z",
+      "articleUrl": "https://www.cherkasyoblenergo.com/media/onovleno-hrafik-pohodynnykh-vidklyuchen-hpv-na-2-sichnya-1?lang=uk",
       "checkedAt": null,
       "queues": [
         {
@@ -43,8 +43,8 @@
           "id": "2.1",
           "intervals": [
             {
-              "from": "05:00",
-              "to": "07:00",
+              "from": "11:00",
+              "to": "13:00",
               "state": "outage"
             },
             {
@@ -63,8 +63,8 @@
           "id": "2.2",
           "intervals": [
             {
-              "from": "07:00",
-              "to": "09:00",
+              "from": "13:00",
+              "to": "15:00",
               "state": "outage"
             },
             {
@@ -78,6 +78,11 @@
           "id": "3.1",
           "intervals": [
             {
+              "from": "13:00",
+              "to": "15:00",
+              "state": "outage"
+            },
+            {
               "from": "19:00",
               "to": "21:00",
               "state": "outage"
@@ -87,11 +92,6 @@
         {
           "id": "3.2",
           "intervals": [
-            {
-              "from": "09:00",
-              "to": "11:00",
-              "state": "outage"
-            },
             {
               "from": "19:00",
               "to": "21:00",
@@ -103,11 +103,6 @@
           "id": "4.1",
           "intervals": [
             {
-              "from": "01:00",
-              "to": "03:00",
-              "state": "outage"
-            },
-            {
               "from": "13:00",
               "to": "15:00",
               "state": "outage"
@@ -117,11 +112,6 @@
         {
           "id": "4.2",
           "intervals": [
-            {
-              "from": "03:00",
-              "to": "05:00",
-              "state": "outage"
-            },
             {
               "from": "21:00",
               "to": "23:00",
@@ -168,8 +158,8 @@
           "id": "6.2",
           "intervals": [
             {
-              "from": "00:00",
-              "to": "01:00",
+              "from": "11:30",
+              "to": "13:00",
               "state": "outage"
             },
             {
